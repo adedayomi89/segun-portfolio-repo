@@ -1,0 +1,90 @@
+{
+ "id": "/",
+ "name": "Segun Ogunsunlade",
+ "short_name": "Segun O.",
+ "description": "Learning strategist, EdTech consultant, author and speaker. Explore the work, read the insights and get in touch.",
+ "start_url": "/?source=app",
+ "scope": "/",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#000000",
+ "theme_color": "#000000",
+ "lang": "en",
+ "dir": "ltr",
+ "categories": [
+  "education",
+  "business",
+  "productivity"
+ ],
+ "icons": [
+  {
+   "src": "assets/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "assets/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "assets/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Work",
+   "short_name": "Work",
+   "url": "/#/work",
+   "icons": [
+    {
+     "src": "assets/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Contact",
+   "short_name": "Contact",
+   "url": "/#/contact",
+   "icons": [
+    {
+     "src": "assets/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Case studies",
+   "short_name": "Studies",
+   "url": "/#/studies",
+   "icons": [
+    {
+     "src": "assets/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "assets/shot-wide.png",
+   "sizes": "1280x720",
+   "type": "image/png",
+   "form_factor": "wide",
+   "label": "Home"
+  },
+  {
+   "src": "assets/shot-narrow.png",
+   "sizes": "390x844",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "Home on a phone"
+  }
+ ]
+}
